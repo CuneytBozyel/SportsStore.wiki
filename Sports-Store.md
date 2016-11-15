@@ -1,6 +1,6 @@
 Bu uygulamada Spor ürünlerin satıldığı bir modul yapıldı.
 
-Aslında kullanılan alt yapı incelememizde fayda var.İlerde projeye angular js de entegre edileçektir.
+Aslında kullanılan alt yapı incelememizde fayda var.İlerde projeye Angular js de entegre edilecektir.
 
 
 1. Katmanlı Mimari(Dependency injection)
